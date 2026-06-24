@@ -1,0 +1,11 @@
+# 核心依赖
+openai>=1.35.0
+python-dotenv>=1.0.0
+PyYAML>=6.0
+Pillow>=10.0.0
+tqdm>=4.66.0
+rich>=13.0.0
+click>=8.1.0
+
+# 可选: SenseVoice 本地转写（中文效果优于 Whisper）
+# funasr>=1.0.0

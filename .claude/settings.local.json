@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c ' *)",
+      "Bash(python main.py --help)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(python main.py --version)",
+      "Bash(python -m pytest tests/ -q)",
+      "Bash(ffmpeg -version)",
+      "Bash(pip list *)",
+      "Bash(pip uninstall *)",
+      "WebSearch",
+      "Bash(python main.py -i \"D:/Data\\(E\\)/Projects/video/output.mp4\" --llm deepseek-v4-pro --transcriber sensevoice --no-resume)",
+      "Read(//c/Users/14447/miniconda3/Scripts/**)",
+      "Read(//c/Users/14447/anaconda3/Scripts/**)",
+      "Read(//c/Users/14447/AppData/Local/anaconda3/Scripts/**)",
+      "Read(//d/Data\\(E\\)/Projects/video/**)"
+    ]
+  }
+}
