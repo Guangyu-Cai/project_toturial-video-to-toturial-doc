@@ -31,7 +31,7 @@ pip install funasr
 
 ```bash
 # 使用 DeepSeek + 本地 SenseVoice（无需 OpenAI Key）
-python main.py -i tutorial.mp4 --llm deepseek-v4-pro --transcriber sensevoice
+python main.py -i tutorial.mp4 --llm deepseek-v4-pro --transcriber sensevoice --no-resume
 
 # 使用 GPT-4o + Whisper API
 python main.py -i tutorial.mp4 --llm gpt-4o
